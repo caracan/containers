@@ -1,6 +1,6 @@
 FROM ghcr.io/siderolabs/talosctl:v1.14.7@sha256:5567c99a07bec8415dd863c182e2854a93e81c97d7efc87ce06d7802e17a9d93 AS talosctl
 
-FROM registry.fedoraproject.org/fedora-toolbox:43@sha256:9c5b43fb000ddec22d9343940ed491417a2273e61383aedafd19db2c713a8011
+FROM registry.fedoraproject.org/fedora-toolbox:43@sha256:c0727b5d1bdf4266cdd5b8109b89a8c750f86779472792ce1da043b347e314bd
 
 COPY --from=talosctl /talosctl /usr/local/bin/talosctl
 
