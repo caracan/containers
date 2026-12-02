@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9-init:latest@sha256:574c248bff94a0e3a13e249cf96118f80b647ac9faebf239faad392895787f7d
+FROM registry.access.redhat.com/ubi9-init:latest@sha256:49a6c69b18986b47860cbc53773ef8513088239f023b2fafa9a9f768364ca790
 
 RUN dnf install -y keepalived; dnf clean all; systemctl enable keepalived
 
