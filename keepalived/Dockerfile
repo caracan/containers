@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9:latest@sha256:7e9e550cff08de263c70e4808b5d93d3cc9efd371e23e5ef2700919896696609 
+FROM registry.access.redhat.com/ubi9:latest@sha256:737372cd5a3c4df27e642c932737787c1374241ba616b1dea5277e1a8264f252 
 
 RUN dnf install -y keepalived; dnf clean all
 
