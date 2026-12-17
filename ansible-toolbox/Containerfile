@@ -1,4 +1,4 @@
-FROM registry.fedoraproject.org/fedora-toolbox:44@sha256:d86c2780f71697df03c8e0ebeca1b2e119fbe2e3748042ec1af1fb94bf0a234b
+FROM registry.fedoraproject.org/fedora-toolbox:44@sha256:3b73dec6287e4fea56ae5ea34d2a8920ef83f7781d5056487df9ce10f77dd8dc
 
 COPY toolbox-packages /root/
 
